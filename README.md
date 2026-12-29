@@ -13,7 +13,7 @@
 <a href="https://shovon-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sakibul-hassan-shovon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:shovon.cse50@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-<a href="https://drive.google.com/file/d/1bnMZjifNv8SAfCMdVELCdcim_53qfT_e/view"><img src="https://img.shields.io/badge/CV-View%20Resume-4285F4?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="CV" /></a>
+<a href="https://shovon.is-a.dev/cv/sakibul-hassan-shovon-full-stack-engineer.pdf"><img src="https://img.shields.io/badge/CV-View%20Resume-4285F4?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="CV" /></a>
 </p>
 
 </div>
