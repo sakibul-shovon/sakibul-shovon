@@ -1,128 +1,155 @@
-<!-- Single-file profile README: no local image assets required. -->
-
 <div align="center">
 
-<!-- Upload shovon-github-banner.gif through GitHub's Markdown editor and paste the generated github.com/user-attachments URL below. -->
-<img width="1100" height="265" alt="shovon-github-banner" src="https://github.com/user-attachments/assets/268e4b2d-2af9-4181-a55e-10bb75d4300f" />
+<img width="1100" alt="Sakibul Hassan Shovon — profile banner" src="https://github.com/user-attachments/assets/268e4b2d-2af9-4181-a55e-10bb75d4300f" />
 
-
-<p><strong>ICPC Regionalist | Hackathon Winner | CSE @ AUST</strong></p>
-<p><strong>Building intelligent AI agents & LLM-powered products that solve real problems.</strong></p>
+<h2>Full-Stack &amp; Agentic AI Engineer</h2>
+<p>CSE @ AUST · ICPC Regionalist · National Hackathon Award Winner</p>
+<p>I build software that moves from real-world problems to working systems, with a focus on reliable AI agents, full-stack engineering, and evidence-driven product development.</p>
 
 <p>
-<a href="https://shovon-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/sakibul-hassan-shovon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:shovon.cse50@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-<a href="https://shovon.is-a.dev/cv/sakibul-hassan-shovon-full-stack-engineer.pdf"><img src="https://img.shields.io/badge/CV-View%20Resume-4285F4?style=for-the-badge&amp;logo=googledrive&amp;logoColor=white" alt="CV" /></a>
+  <a href="https://shovon.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sakibul-hassan-shovon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://shovon.is-a.dev/cv/sakibul-hassan-shovon-full-stack-engineer.pdf"><img src="https://img.shields.io/badge/CV-View%20Resume-B91C1C?style=for-the-badge" alt="CV (PDF)" /></a>
+  <a href="mailto:shovon.cse50@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
+<sub>Based in Dhaka, Bangladesh · Open to software engineering and AI internships, research collaborations, and open-source work.</sub>
+
 </div>
 
 ---
 
-## About Me
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <h3>Engineer by craft. Product-minded by approach.</h3>
-      <p><strong>Based in Dhaka, Bangladesh</strong><br/>
-      B.Sc. in Computer Science &amp; Engineering · AUST<br/>
-      Head of IT &amp; Innovation · AUSTPIC</p>
-      <hr/>
-      <p><strong>WHAT I BUILD</strong><br/>
-      AI agents, RAG pipelines &amp; reliable LLM-powered workflows<br/>
-      Full-stack systems from requirements to deployment</p>
-      <p><strong>BEYOND THE CODE</strong><br/>
-      Product thinking · Business problem-solving · Responsible AI<br/>
-      Multilingual AI safety research · Technical leadership</p>
-      <p><strong>OPEN TO</strong><br/>
-      AI / Product Engineering · Open Source · Applied Research · Collaboration</p>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-I enjoy the entire journey from **understanding a problem** and making technical trade-offs to **shipping, validating, and presenting a working solution**. My work sits at the intersection of **AI engineering, product development, business value, and responsible innovation**.
-
-## Impact at a Glance
+## Impact at a glance
 
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="50%"><h3>National 2nd Runner-Up</h3><strong>Robi Data Privacy Avengers 2026</strong><br/>700+ teams nationwide</td>
-    <td align="center" width="50%"><h3>Global #80 / 3,062</h3><strong>HackerRank Orchestrate 2026</strong><br/>Top 2.6% globally</td>
+    <td width="50%" align="center"><h3>31K+ page loads</h3><strong>AUST CSE Carnival 8.0</strong><br/>460 registrations · 557 participants</td>
+    <td width="50%" align="center"><h3>National 2nd Runner-Up</h3><strong>Robi Data Privacy Avengers 2026</strong><br/>700+ registered teams</td>
   </tr>
   <tr>
-    <td align="center"><h3>31K+ Page Loads</h3><strong>AUST CSE Carnival 8.0</strong><br/>460 registrations / 557 participants</td>
-    <td align="center"><h3>ICPC Regionalist</h3><strong>Dhaka Regional 2025 Onsite</strong><br/>1,000+ programming problems solved across judges</td>
+    <td align="center"><h3>Global #80 / 3,062</h3><strong>HackerRank Orchestrate</strong><br/>September 2026 · Top 2.6% · Solo</td>
+    <td align="center"><h3>ICPC Regionalist</h3><strong>Dhaka Regional 2025 Onsite</strong><br/>1,000+ problems solved across judges</td>
   </tr>
 </table>
 </div>
 
----
+## What I'm working on
 
-## Featured Projects
+I'm a final-year CSE student at Ahsanullah University of Science and Technology (AUST), interested in how intelligent systems behave beyond a successful demo. I work across the stack — from problem discovery and product requirements to backend architecture, interfaces, deployment, testing and evaluation.
 
-### [01 / AUST CSE Carnival 8.0 — Full-Stack Event Platform](https://www.austcsecarnival.com/)
+- **Agentic AI:** multi-step workflows, retrieval, tool use, privacy, evaluation and agent reliability.
+- **Full-stack engineering:** modern web applications, APIs, databases and deployment.
+- **Research:** multilingual AI safety and reliable agents under resource constraints.
 
-**Lead Developer & Organizer** | `Next.js` `FastAPI` `PostgreSQL` `Docker`
+## Selected engineering projects
 
-Led end-to-end development for a deployed, multi-segment event platform, covering participant registration, team management, judging, live quiz interactions, event booking, and administrative tools. Worked closely with organizers to translate operational requirements into usable software.
+### [AUST CSE Carnival 8.0 — Event Management Platform](https://www.austcsecarnival.com/)
 
-**Impact:** `460 registrations` · `557 participants` · `31K+ page loads`
+**Lead Developer & Organizer** · `Next.js` `FastAPI` `PostgreSQL` `Docker`
 
-[Explore the live platform](https://www.austcsecarnival.com/)
+Led end-to-end development for a deployed multi-segment event platform, including registration, team management, judging, live quizzes, event booking and administration. Translated organizers' operational needs into software used by hundreds of participants.
 
-### 02 / JIMMA — Consent-Aware AI Data Governance
+**Impact:** 460 registrations · 557 participants · 31K+ page loads
 
-**National 2nd Runner-Up, Robi Data Privacy Avengers 2026** | `Responsible AI` `Privacy Engineering` `Product Thinking`
+[Explore the platform](https://www.austcsecarnival.com/)
 
-I independently designed and built **JIMMA**, the functional AI data governance prototype for Team Sed_People at Robi Data Privacy Avengers 2026. I implemented consent-aware decisions, purpose-based access control, data minimization, and auditable AI access logic; validated the prototype against **40 synthetic test scenarios**; and presented the solution during the competition. The national award was a **team achievement**, while the prototype's engineering and implementation were my work.
+### [Pathwarden — Graph-Native AI Agent Security](https://github.com/sakibul-shovon/pathwarden)
 
-**Scope:** Competition prototype with synthetic data, **not a production deployment**.
+`FalkorDB` `Python` `FastAPI` `React` · Graph Hacks 2026
 
-### 03 / Support Triage Agent — Retrieval-Grounded AI Workflow
+Tracks data lineage across multi-agent workflows and uses deterministic graph queries to identify unsafe information flows before external actions. The offline evaluation suite and scripted scenarios can run without an LLM API key.
 
-**HackerRank Orchestrate** | `AI Agents` `Hybrid Retrieval` `RAG` `Evaluation`
+**Engineering focus:** explainable policy decisions, graph-native security, and reproducible evaluation.
 
-Built an autonomous triage pipeline using domain routing, **BM25 + semantic retrieval**, rule-based safeguards, LLM reasoning, confidence assessment, and grounding checks. Evaluated the workflow on **29 support tickets** with a knowledge base of approximately **770 documents**.
+[Source code & quickstart](https://github.com/sakibul-shovon/pathwarden) · [Demo video](https://www.youtube.com/watch?v=Sy9g-40IoUk)
 
-**Engineering focus:** Reliability, measurable evaluation, transparent decisions, and handling failures beyond a basic LLM wrapper.
+### JIMMA — Consent-Aware AI Data Governance
 
-[View source repository](https://github.com/sakibul-shovon/hackerrank-orchestrate-may26)
+**National 2nd Runner-Up · Robi Data Privacy Avengers 2026** · `Privacy Engineering` `Responsible AI`
 
+Designed and built the functional prototype for Team Sed_People, implementing consent-aware decisions, purpose-based access control, data minimization and auditable access logic. The prototype was validated against **40 synthetic test scenarios**.
 
----
+The award was a team achievement; prototype engineering and implementation were my work. This was a competition prototype, not a production deployment.
 
-## Achievements & Recognition
+### [Support Triage Agent — Retrieval-Grounded AI Workflow](https://github.com/sakibul-shovon/hackerrank-orchestrate-may26)
 
-<sub>Open each category to explore the full competition history.</sub>
+`Python` `RAG` `Hybrid Retrieval` `Evaluation` · HackerRank Orchestrate
 
-<details open>
-<summary><strong>Featured Achievements — National & Global Recognition</strong></summary>
+Built a triage pipeline with domain routing, BM25 and semantic retrieval, rule-based safeguards, confidence assessment and grounding checks.
 
-- **2nd Runner-Up** — Robi Data Privacy Avengers 2026 (**700+ registered teams**; Team Sed_People)
-- **Global Rank #80 / 3,062** — HackerRank Orchestrate, September 2026 (**Top 2.6%**; 1st from Bangladesh)
-- **Global Rank #123 / 1,983** — HackerRank Orchestrate, August 2026 (solo)
-- **Top 5** — INNOVATEX National Hackathon 2025 (**160+ teams**)
-- **Top 10 Finalist** — Techathon Nationals & Rover Summit Hackathon 2026 (**250+ teams**)
-- **ICPC Dhaka Regional 2025** — Onsite Participant (AUST Bumblebee)
-- **Top 6 Finalist** — Hult Prize at AUST 2026 (**60+ teams**)
+**Evaluation:** 29 support tickets · approximately 770 knowledge-base documents
+
+[Source code](https://github.com/sakibul-shovon/hackerrank-orchestrate-may26)
+
+### [Ebarki — AI-Assisted Consumer Resolution](https://github.com/sakibul-shovon/YUNet-hackathon)
+
+**AIgnite Buildathon 2026** · Consumer-facing AI · Bangla & English
+
+Created a consumer dispute preparation workspace that organizes receipts and messages, reconciles payment evidence, and helps users review possible next steps before producing editable documents. Includes evidence traceability and uncertainty-aware review.
+
+[Source code](https://github.com/sakibul-shovon/YUNet-hackathon) · [Demo video](https://www.youtube.com/watch?v=FE5Hs5RiUUw)
+
+<details>
+<summary><strong>More projects to explore</strong></summary>
+
+| Project | Focus |
+|---|---|
+| [UNDERWRITE](https://github.com/sakibul-shovon/UNDERWRITE) | Evidence-bounded payment authorization for autonomous AI agents; testnet prototype |
+| [PSL Document Intelligence](https://github.com/sakibul-shovon/psl-system) | Legal RAG, source-grounded document generation and feedback-driven refinement |
+| [Dhaka Tesla Pool](https://github.com/sakibul-shovon/dhaka-tesla-pool) | Product requirements and system design |
 
 </details>
 
-<details>
-<summary><strong>Hackathons & Refactoring Contests — Full History</strong></summary>
+---
 
-- **Global Rank #80 / 3,062** — HackerRank Orchestrate 2026, September (solo; Top 2.6%)
-- **Global Rank #123 / 1,983** — HackerRank Orchestrate 2026, August (solo)
-- **Rank 5** — BUBT InnovateX Hackathon 2025 (TestCase Titans)
-- **Top 10** — Techathon Nationals & Rover Summit Hackathon 2026 (TestCase Titans)
+## Open source & community
+
+### [Bangladesh Hackathon Archive](https://github.com/sakibul-shovon/bd-hackathon-archive)
+
+A community-driven archive of Bangladesh's university and national hackathon problem sets. It brings scattered resources together so future participants can prepare, learn and build on previous challenges.
+
+[![Stars](https://img.shields.io/github/stars/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/stargazers)
+[![Forks](https://img.shields.io/github/forks/sakibul-shovon/bd-hackathon-archive?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-welcome-238636?style=flat-square)](https://github.com/sakibul-shovon/bd-hackathon-archive/blob/main/CONTRIBUTING.md)
+
+**Know of a publicly shareable problem statement that's missing?** [Contribute it](https://github.com/sakibul-shovon/bd-hackathon-archive/blob/main/CONTRIBUTING.md) or [open an issue](https://github.com/sakibul-shovon/bd-hackathon-archive/issues).
+
+## Research & publications
+
+- **Accepted paper · ACET 2027** — Research on indoor environmental health risk estimation without particulate sensors.
+- **Multilingual AI safety (ongoing)** — Studying how Bengali, English, Banglish and code-switched inputs affect prompt-injection behavior and agent safety.
+- **AI agent reliability (ongoing)** — Exploring retrieval, verification, planning and evaluation under resource constraints.
+
+I'm interested in reproducible experiments, meaningful baselines and research collaborations at the intersection of software engineering and trustworthy AI.
+
+## Experience & leadership
+
+| Role | Organization | What I did |
+|---|---|---|
+| **Head of IT & Innovation** | AUST Programming and Informatics Club (AUSTPIC) · Aug 2026 – Present | Technical direction, infrastructure, software delivery, team coordination and mentoring |
+| **Industrial Attachment** | Dynamic Solution Innovators (DSi) · Apr 2026 | Two-week attachment with hands-on exposure to full-stack development and team workflows |
+| **B.Sc. in CSE** | Ahsanullah University of Science and Technology · 2023 – Present | Final-year student · Expected graduation 2027 |
+
+---
+
+## Achievements & recognition
+
+| Recognition | Competition |
+|---|---|
+| **National 2nd Runner-Up** | Robi Data Privacy Avengers 2026 · 700+ registered teams |
+| **Global #80 / 3,062** | HackerRank Orchestrate · September 2026 · Top 2.6% |
+| **Global #123 / 1,983** | HackerRank Orchestrate · August 2026 |
+| **Top 5** | BUBT InnovateX Hackathon 2025 · 160+ teams |
+| **Top 10 Finalist** | Techathon Nationals & Rover Summit Hackathon 2026 · 250+ teams |
+| **Top 20 Finalist** | AIgnite Buildathon 2026 |
+| **ICPC Regionalist** | Dhaka Regional 2025 Onsite · AUST Bumblebee |
+
+<details>
+<summary><strong>More hackathons & refactoring contests</strong></summary>
+
 - **Rank 18** — SciBlitz AI Hackathon 2026 (nationwide; solo)
+- **Top 30** — CoU TechNova AI Hackathon 2026
 - **Top 50 (Finals)** — CUET Micro-Ops Hackathon 2025 (TestCase Titans)
 - **2nd Runner-Up** — AUST CSE Carnival 6.0 Hackathon 2025 (TestCase Titans)
 - **2nd Runner-Up** — Code Refactoring Contest, AUST CSE Carnival 5.0 (2025; TestCase Titans)
@@ -131,7 +158,7 @@ Built an autonomous triage pipeline using domain routing, **BM25 + semantic retr
 </details>
 
 <details>
-<summary><strong>Competitive Programming — Contest Results</strong></summary>
+<summary><strong>Competitive programming contest history</strong></summary>
 
 - **Rank 265** — ICPC Dhaka Regional 2025 Onsite (AUST Bumblebee)
 - **Rank 67** — BUBT IUCPC National Programming Contest 2025 (AUST Bumblebee)
@@ -142,9 +169,9 @@ Built an autonomous triage pipeline using domain routing, **BM25 + semantic retr
 </details>
 
 <details>
-<summary><strong>Innovation, Entrepreneurship & Other Recognition</strong></summary>
+<summary><strong>Innovation, entrepreneurship & other recognition</strong></summary>
 
-- **Finalist, Top 6** — Hult Prize at AUST 2026
+- **Top 6 Finalist** — Hult Prize at AUST 2026
 - **2nd Runner-Up** — Resolute 2.0, AUST Career Development Club Idea Generation Competition
 - **Finalist** — AUST Quiz Competition
 - **Regional Champion** — National High School Programming Contest (NHSPC) 2017
@@ -153,97 +180,17 @@ Built an autonomous triage pipeline using domain routing, **BM25 + semantic retr
 
 </details>
 
----
+## Technical toolkit
 
-## Experience & Leadership
+| Area | Technologies |
+|---|---|
+| AI & agent engineering | Python, LangGraph, LangChain, RAG, Hugging Face, PyTorch, scikit-learn |
+| Frontend | TypeScript, JavaScript, React, Next.js, Tailwind CSS |
+| Backend & APIs | FastAPI, Node.js, Spring Boot, REST APIs |
+| Data & infrastructure | PostgreSQL, MongoDB, MySQL, Docker, GitHub Actions, Vercel, Git |
+| Algorithms & systems | C++, Java, graphs, dynamic programming, data structures |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Head of IT & Innovation</h3>
-      <strong>AUST Programming and Informatics Club (AUSTPIC)</strong><br/>
-      <code>Aug 2026 – Present</code><br/><br/>
-      Contribute to technical direction, software delivery, infrastructure decisions, team coordination, and mentoring student developers.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Industrial Attachment</h3>
-      <strong>Dynamic Solution Innovators (DSi)</strong><br/>
-      <code>Apr 2026</code><br/><br/>
-      Completed a two-week industrial attachment with hands-on exposure to full-stack development, team workflows, and software product engineering.
-    </td>
-  </tr>
-</table>
-
-## Research & What I'm Exploring
-
-- **AI agent reliability:** Planning, retrieval, verification, safety checks, and evaluation under constraints.
-- **Multilingual AI safety:** Experiments involving Bengali, English, Banglish, and code-switched prompt-injection behavior.
-- **Product-minded engineering:** Turning unclear requirements into working systems while considering user needs, governance, and measurable outcomes.
-
-**Education:** B.Sc. in Computer Science & Engineering, Ahsanullah University of Science and Technology (AUST), **2023–present**.
-
----
-
-## Tech Arsenal
-
-<div align="center">
-
-### AI, LLMs & Data
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Languages & Full-Stack Development
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### Databases, Infrastructure & Tools
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
----
-
-## GitHub Analytics
-
-<div align="center">
-
-  <!-- Streak card: this is the card that rendered correctly in your screenshot. -->
-  <a href="https://github.com/sakibul-shovon?tab=overview">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=sakibul-shovon&amp;theme=tokyonight&amp;hide_border=true&amp;date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" height="190" />
-  </a>
-
-  <p>
-    <a href="https://github.com/sakibul-shovon?tab=overview"><img src="https://img.shields.io/badge/Contribution_Graph-View_on_GitHub-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View contribution graph" /></a>
-    <a href="https://github.com/sakibul-shovon?tab=repositories"><img src="https://img.shields.io/badge/Public_Repositories-Explore-334155?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore public repositories" /></a>
-  </p>
-
-  <p><sub>Live contributions and repository languages are available on GitHub directly. This avoids broken public stats and activity-graph image servers.</sub></p>
-
-</div>
-
----
-
-## Competitive Programming Journey
+## Competitive programming
 
 <div align="center">
 
@@ -254,47 +201,37 @@ Built an autonomous triage pipeline using domain routing, **BM25 + semantic retr
 ![Codeforces Rating](https://cp-logo.vercel.app/codeforces/_shovon_)
 ![AtCoder Rating](https://cp-logo.vercel.app/atcoder/_shovon05)
 
-<table align="center">
-  <tr>
-    <th>Problem Solving</th>
-    <th>Contest Experience</th>
-    <th>Core Strengths</th>
-  </tr>
-  <tr>
-    <td align="center"><strong>1,000+</strong> problems solved</td>
-    <td align="center">ICPC Regional 2025, BUBT IUCPC, NCPC</td>
-    <td align="center">Graphs, DP, data structures, algorithms</td>
-  </tr>
-</table>
-
-[![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=_shovon_&theme=tokyonight&force_username=true&border_color=1F2328)](https://codeforces.com/profile/_shovon_)
-
 </div>
 
----
-
-## Let's Connect & Collaborate
+<details>
+<summary><strong>GitHub activity & contribution history</strong></summary>
 
 <div align="center">
-  <p>Open to conversations on AI engineering, product building, responsible AI, applied research, open-source projects, and ambitious startup ideas.</p>
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sakibul-hassan-shovon)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://shovon-portfolio.vercel.app/)
-  [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shovon.cse50@gmail.com)
-  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/sakibulhassanshovon05)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sh_shovon_)
-  [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shovon0005)
-
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=sakibul-shovon&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile view counter"/>
-  <a href="https://github.com/sakibul-shovon?tab=followers"><img src="https://img.shields.io/github/followers/sakibul-shovon?label=Followers&style=social" alt="GitHub followers"/></a>
-</div>
-
-### Contribution Snake
-
-<!-- This SVG relies on the existing GitHub Actions-generated `output` branch. -->
-<div align="center">
+  <a href="https://github.com/sakibul-shovon?tab=overview">
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=sakibul-shovon&amp;theme=tokyonight&amp;hide_border=true&amp;date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" height="190" />
+  </a>
+  <p><a href="https://github.com/sakibul-shovon?tab=overview">Contribution graph</a> · <a href="https://github.com/sakibul-shovon?tab=repositories">Public repositories</a></p>
   <img src="https://raw.githubusercontent.com/sakibul-shovon/sakibul-shovon/output/github-snake-dark.svg" alt="Animated contribution snake" width="95%" />
 </div>
 
+</details>
+
 ---
+
+## Let's build something together
+
+I'm open to **software engineering and AI internships, research collaborations and open-source contributions**. If you're building an AI-powered product, exploring trustworthy agent systems or solving an interesting engineering problem, I'd love to hear from you.
+
+<div align="center">
+
+[Portfolio](https://shovon.is-a.dev/) · [LinkedIn](https://www.linkedin.com/in/sakibul-hassan-shovon/) · [Resume](https://shovon.is-a.dev/cv/sakibul-hassan-shovon-full-stack-engineer.pdf) · [Email](mailto:shovon.cse50@gmail.com) · [X](https://x.com/shovon0005)
+
+<details>
+<summary>Other social links</summary>
+<p><a href="https://facebook.com/sakibulhassanshovon05">Facebook</a> · <a href="https://instagram.com/sh_shovon_">Instagram</a></p>
+</details>
+
+<img src="https://komarev.com/ghpvc/?username=sakibul-shovon&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat" alt="Profile view counter" />
+<a href="https://github.com/sakibul-shovon?tab=followers"><img src="https://img.shields.io/github/followers/sakibul-shovon?label=Followers&amp;style=social" alt="GitHub followers" /></a>
+
+</div>
